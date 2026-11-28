@@ -13,7 +13,7 @@
   <img src="https://file.garden/ama9XCwzPDRasddf/Untitled169_20261127195434.png" width="100" height="100">
   </a>
   $\color{#d0e8f2}{\textsf{⠀⠀   ⠀      ⠀ི  ⠀    ⠀⠀⠀⠀⠀⠀ ata꒱}}$</p>
-<p align="right"> $\color{#d0e8f2}{\textsf{ ⠀    ⠀    straw⠀   ⠀⠀    ⠀    ⠀⠀⠀⠀⠀ ⠀. }}$   <a href="https://needygwrloverdose.straw.page"> <img src="https://file.garden/ama9XCwzPDRasddf/Untitled169_20261127195506.png" width="100" height="100"> </a> </p>
+<p align="right"> $\color{#d0e8f2}{\textsf{ .⠀   ⠀     ⠀    straw⠀   ⠀⠀    ⠀    ⠀⠀⠀⠀⠀ ⠀. }}$   <a href="https://needygwrloverdose.straw.page"> <img src="https://file.garden/ama9XCwzPDRasddf/Untitled169_20261127195506.png" width="100" height="100"> </a> </p>
 
 <p> ⠀</p>
 <p> ⠀</p>
