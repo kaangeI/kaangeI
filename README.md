@@ -8,7 +8,8 @@
 
 <p align="center"> $\color{#d0e8f2}{\textsf{ഒ⠀ ⠀ི۪۪ 🧬 ✚ ⠀⠀⠀⠀⠀⠀ ๑ ͡ຽ 𓈒ּ֯ ͚༷͝ᩚ⃝⠀ ໒꒱}}$ </p>
 
-<p align="left"> [<img src="https://file.garden/ama9XCwzPDRasddf/Untitled169_20261127195434.png" width="100" height="100">](jine.atabook.org) $\color{#d0e8f2}{\textsf{⠀ ⠀ི۪۪  ⠀⠀⠀⠀⠀⠀ ๑ ͡ata⠀ ໒꒱}}$</p>
+<p align="left"> [<img src="https://file.garden/ama9XCwzPDRasddf/Untitled169_20261127195434.png" width="100" height="100">](jine.atabook.org) </p>
+<p align="left"> $\color{#d0e8f2}{\textsf{⠀ ⠀ི۪۪  ⠀⠀⠀⠀⠀⠀ ๑ ͡ata⠀ ໒꒱}}$</p>
 <p align="right"> $\color{#d0e8f2}{\textsf{ straw⠀ ⠀ི۪۪  ⠀⠀⠀⠀⠀⠀ ⠀ ໒꒱}}$ <img src="https://file.garden/ama9XCwzPDRasddf/Untitled169_20261127195506.png" width="100" height="100"> </p>
 
 <p> ⠀</p>
