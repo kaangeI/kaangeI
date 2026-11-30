@@ -7,12 +7,12 @@
 <p align="center"> <img src="https://file.garden/ama9XCwzPDRasddf/IMG_3767.png" width="512" height="20"> </p>
 <p align="center"> $\color{#d0e8f2}{\textsf{ഒ⠀ ⠀ི۪۪ 🧬 ✚ ⠀⠀⠀⠀⠀⠀ ๑ ͡ຽ 𓈒ּ֯ ͚༷͝ᩚ⃝⠀ ໒꒱}}$ </p>
 
-<p align="left"> 
+<p align="center"> 
   <a href="https://jine.atabook.org">
-  <img src="https://file.garden/ama9XCwzPDRasddf/Untitled169_20261127195434.png" width="150" height="150">
+  <img src="https://file.garden/ama9XCwzPDRasddf/Untitled169_20261127195434.png" width="150" height="150" align=left>
   </a>
   $\color{#d0e8f2}{\textsf{⠀⠀   ⠀      ⠀ི  ⠀    ⠀⠀⠀⠀⠀⠀ ata꒱}}$</p>
-<p align="right"> $\color{#d0e8f2}{\textsf{ .⠀   ⠀     ⠀    straw⠀   ⠀⠀    ⠀    . }}$   <a href="https://needygwrloverdose.straw.page"> <img src="https://file.garden/ama9XCwzPDRasddf/Untitled169_20261127195506.png" width="150" height="150"> </a> </p>
+<p align="center"><a href="https://needygwrloverdose.straw.page"> <img src="https://file.garden/ama9XCwzPDRasddf/Untitled169_20261127195506.png" width="150" height="150" align="right"> </a>  $\color{#d0e8f2}{\textsf{ .⠀   ⠀     ⠀    straw⠀   ⠀⠀    ⠀    . }}$   </p>
 
 <p> ⠀</p>
 <p> ⠀</p>
