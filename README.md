@@ -11,8 +11,8 @@
   <a href="https://jine.atabook.org">
   <img src="https://file.garden/ama9XCwzPDRasddf/Untitled169_20261127195434.png" width="150" height="150" align=left>
   </a>
-  $\color{#d0e8f2}{\textsf{⠀⠀   ⠀      ⠀ི  ⠀    ⠀⠀⠀⠀⠀⠀ ata꒱}}$</p>
-<p align="center"><a href="https://needygwrloverdose.straw.page"> <img src="https://file.garden/ama9XCwzPDRasddf/Untitled169_20261127195506.png" width="150" height="150" align="right"> </a>  $\color{#d0e8f2}{\textsf{ .⠀   ⠀     ⠀    straw⠀   ⠀⠀    ⠀    . }}$   </p>
+  $\color{#f2d0db}{\textsf{⠀⠀   ⠀      ⠀ི  ⠀  01  ⠀⠀⠀⠀⠀⠀ ata꒱}}$</p>
+<p align="center"><a href="https://needygwrloverdose.straw.page"> <img src="https://file.garden/ama9XCwzPDRasddf/Untitled169_20261127195506.png" width="150" height="150" align="right"> </a>  $\color{#d0e8f2}{\textsf{ .⠀   ⠀   02  ⠀    straw⠀   ⠀⠀    ⠀    . }}$   </p>
 
 <p> ⠀</p>
 <p> ⠀</p>
