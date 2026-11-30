@@ -1,4 +1,4 @@
-<p align="center"> <img src="https://file.garden/ama9XCwzPDRasddf/IMG_3767.png"> </p>
+<p align="center"> <img src="https://file.garden/ama9XCwzPDRasddf/IMG_3767.png" width="512" height="20"> </p>
 <p> ⠀</p>
 <p> ⠀</p>
 <p> ⠀</p>
@@ -30,5 +30,7 @@
 <p align="center">
 <a href="https://hits.sh/github.com/daniedibles/"><img alt="Hits" src="https://hits.sh/github.com/daniedibles.svg?style=plastic&label=%F0%9D%93%BCubscribers&color=e3bec9&labelColor=ffffff"/></a>
 </p>
-
-<p align="center"> <img src="https://file.garden/ama9XCwzPDRasddf/IMG_3767.png"> </p>
+<p> ⠀</p>
+<p> ⠀</p>
+<p> ⠀</p>
+<p align="center"> <img src="https://file.garden/ama9XCwzPDRasddf/IMG_3767.png" width="512" height="20"> </p>
