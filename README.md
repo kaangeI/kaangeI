@@ -1,12 +1,9 @@
-<p align="center"> <img src="https://file.garden/ama9XCwzPDRasddf/IMG_3767.png" width="512" height="20"> </p>
 <p> ⠀</p>
 <p> ⠀</p>
 <p> ⠀</p>
 <p align="center"> $\color{#f2d0db}{\textbf{꒱ 𓏪̣̣ ̼̬︧ 𓈒ֺּׅ 𝓽he 𝓲nternet 𝓪ngel has 𝓭escended!}}$ </p>
-<p> ⠀</p>
-<p> ⠀</p>
-<p align="center"> <img src="https://file.garden/ama9XCwzPDRasddf/Untitled168_20261127194549.png" width="400" height="310"> </p>
-
+<p> <img src="https://file.garden/ama9XCwzPDRasddf/Untitled168_20261127194549.png" width="400" height="310" align="left"> <img src="https://file.garden/ama9XCwzPDRasddf/Untitled174_20261129184553.png" align="right"> </p>
+<p align="center"> <img src="https://file.garden/ama9XCwzPDRasddf/IMG_3767.png" width="512" height="20"> </p>
 <p align="center"> $\color{#d0e8f2}{\textsf{ഒ⠀ ⠀ི۪۪ 🧬 ✚ ⠀⠀⠀⠀⠀⠀ ๑ ͡ຽ 𓈒ּ֯ ͚༷͝ᩚ⃝⠀ ໒꒱}}$ </p>
 
 <p align="left"> 
